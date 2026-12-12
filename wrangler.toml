@@ -1,0 +1,9 @@
+
+name = "noir-planner-api"
+main = "index.js"
+compatibility_date = "2026-12-12"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "noir-planner-db"
+database_id = "YOUR_DATABASE_ID"
