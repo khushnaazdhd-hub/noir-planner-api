@@ -6,4 +6,4 @@ compatibility_date = "2026-12-12"
 [[d1_databases]]
 binding = "DB"
 database_name = "noir-planner-db"
-database_id = "YOUR_DATABASE_ID"
+database_id = "7ba82ff3-9867-4be2-8a40-caab9981e77a"
